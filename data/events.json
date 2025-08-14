@@ -1,0 +1,58 @@
+[
+  {
+    "year": 1959,
+    "title": "Debut Barbie",
+    "description": "Barbie was introduced to the world in 1959, created by Ruth Handler and produced by Mattel.",
+    "imageURL": "debut.png",
+    "category": "Introduction"
+  },
+  {
+    "year": 1960,
+    "title": "Fashion Expansion",
+    "description": "Barbie’s wardrobe and career options expanded in the 1960s.",
+    "imageURL": "fashion.jpeg",
+    "category": "Fashion"
+  },
+  {
+    "year": 1971,
+    "title": "Malibu Barbie",
+    "description": "Malibu Barbie hit the shelves with a suntanned look and casual style.",
+    "imageURL": "malibu.jpg",
+    "category": "Beach"
+  },
+  {
+    "year": 1985,
+    "title": "CEO Barbie",
+    "description": "Barbie takes on the corporate world as a business executive.",
+    "imageURL": "ceo.png",
+    "category": "Career"
+  },
+  {
+    "year": 1992,
+    "title": "President Barbie",
+    "description": "Barbie runs for president, inspiring young girls to dream big.",
+    "imageURL": "pres.jpeg",
+    "category": "Career"
+  },
+  {
+    "year": 2000,
+    "title": "Millennium Barbie",
+    "description": "Special edition Barbie celebrates the new millennium.",
+    "imageURL": "mil.jpeg",
+    "category": "Collector"
+  },
+  {
+    "year": 2016,
+    "title": "Body Diversity",
+    "description": "Mattel introduces different body shapes, skin tones, and hairstyles.",
+    "imageURL": "bd.jpeg",
+    "category": "Diversity"
+  },
+  {
+    "year": 2023,
+    "title": "Barbie Movie",
+    "description": "The Barbie movie becomes a global pop culture event.",
+    "imageURL": "movie.jpeg",
+    "category": "Media"
+  }
+]
